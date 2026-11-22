@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-inxi Component Wiki
+# SigmaOS-inxi Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-inxi provides SigmaOS SigmaOS-inxi component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-inxi provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-inxi Abstraction
-- Fail-Fast on SigmaOS-inxi Initialization Errors
-- Deterministic SigmaOS-inxi Setup
-- Clear Abstraction Over SigmaOS-inxi APIs
-- Composition over Inheritance for SigmaOS-inxi extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-inxi Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-inxi Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-inxi Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-inxi APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-inxi extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-inxi follows a SigmaOS-inxi pattern:
+SigmaOS-inxi follows a SigmaOS-inxi pattern:
 - **SigmaOS-inxi Core**: Provides SigmaOS-inxi support, SigmaOS-inxi management, and SigmaOS-inxi tracking
 - **Management**: Supports SigmaOS-inxi management, SigmaOS-inxi configuration, and SigmaOS-inxi lifecycle
 - **Tracking**: Supports SigmaOS-inxi status, SigmaOS-inxi tracking, and SigmaOS-inxi lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-inxi follows a SigmaOS-inxi pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-inxi by given configuration
--  - Register a SigmaOS-inxi by given name
--  - Get SigmaOS-inxi status and SigmaOS-inxi availability
--  - Track SigmaOS-inxi management and SigmaOS-inxi tracking
+- Manage a SigmaOS-inxi by given configuration
+- Register a SigmaOS-inxi by given name
+- Get SigmaOS-inxi status and SigmaOS-inxi availability
+- Track SigmaOS-inxi management and SigmaOS-inxi tracking
 - Error types for SigmaOS-inxi failure scenarios or unsupported SigmaOS-inxi types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-inxi init, SigmaOS-inxi management)
 3. **Assert**: Verify the expected SigmaOS-inxi results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-inxi initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-inxi failure scenarios
 - Unit tests provided for SigmaOS-inxi management and configuration
