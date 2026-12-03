@@ -1,7 +1,7 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS-inxi - System Information Tool component
 // inxi-style comprehensive system info reporter for SigmaOS,
-// inspired by Arch's inxi package.
+// SigmaOS-native component's inxi package.
 
 use std::collections::HashMap;
 use std::fmt;
