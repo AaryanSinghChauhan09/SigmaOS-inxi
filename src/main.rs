@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-inxi — system information reporter (inxi-style).
 //!
 //! Usage: sigmaos-inxi [-v|--verbose] [section ...]

@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 // SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS-inxi - System Information Tool component
 // inxi-style comprehensive system info reporter for SigmaOS,
