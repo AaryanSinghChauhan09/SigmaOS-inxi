@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-inxi
 - **Description:** SigmaOS SigmaOS-inxi component
-- **Implementation:** Rust crate — 2 source file(s), ~1093 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~1111 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (26 minutes ago)
+- **Last commit:** fix: real boot_time_ms from /proc/stat btime (4 minutes ago)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
