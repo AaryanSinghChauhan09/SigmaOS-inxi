@@ -754,6 +754,10 @@ fn collect_battery() -> Option<BatteryInfo> {
 }
 
 fn collect_os() -> OsInfo {
+    let uptime_seconds = read_file("/proc/uptime")
+        .and_then(|s| s.split_whitespace().next()?.parse::<f64>().ok())
+        .map(|f| f as u64)
+        .unwrap_or(0);
     let mut os = OsInfo {
         name: "SigmaOS".into(),
         version: String::new(),
@@ -763,11 +767,25 @@ fn collect_os() -> OsInfo {
         hostname: read_trim("/proc/sys/kernel/hostname")
             .or_else(|| read_trim("/etc/hostname"))
             .unwrap_or_default(),
-        uptime_seconds: read_file("/proc/uptime")
-            .and_then(|s| s.split_whitespace().next()?.parse::<f64>().ok())
-            .map(|f| f as u64)
+        uptime_seconds,
+        // btime from /proc/stat is the real boot epoch (seconds);
+        // fall back to now-minus-uptime when unavailable.
+        boot_time_ms: read_file("/proc/stat")
+            .and_then(|s| {
+                s.lines()
+                    .find_map(|l| l.strip_prefix("btime "))?
+                    .trim()
+                    .parse::<u64>()
+                    .ok()
+            })
+            .map(|secs| secs.saturating_mul(1000))
+            .or_else(|| {
+                std::time::SystemTime::now()
+                    .duration_since(std::time::UNIX_EPOCH)
+                    .ok()
+                    .map(|d| (d.as_secs().saturating_sub(uptime_seconds)).saturating_mul(1000))
+            })
             .unwrap_or(0),
-        boot_time_ms: 0,
     };
     if let Some(text) = read_file("/etc/os-release") {
         for line in text.lines() {
