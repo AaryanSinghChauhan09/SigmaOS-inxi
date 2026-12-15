@@ -9,13 +9,19 @@
 use inxi::SystemReport;
 use std::process::ExitCode;
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-inxi [-v|--verbose] [cpu|mem|disk|gpu|net|battery|os|uptime ...]\n\
+const USAGE: &str =
+    "usage: sigmaos-inxi [-v|--verbose] [cpu|mem|disk|gpu|net|battery|os|uptime ...]\n\
          \n\
-         no sections prints the full report"
-    );
+         no sections prints the full report";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
@@ -24,7 +30,7 @@ fn main() -> ExitCode {
     for a in std::env::args().skip(1) {
         match a.as_str() {
             "-v" | "--verbose" | "-F" => verbose = true,
-            "-h" | "--help" => usage(),
+            "-h" | "--help" => help(),
             s if s.starts_with('-') => {
                 eprintln!("sigmaos-inxi: unknown flag {s}");
                 usage();
