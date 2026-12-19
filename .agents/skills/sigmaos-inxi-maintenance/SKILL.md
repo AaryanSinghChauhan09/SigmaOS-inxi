@@ -1,6 +1,6 @@
 ---
 name: sigmaos-inxi-maintenance
-description: Maintain SigmaOS-inxi (system): SigmaOS SigmaOS-inxi component
+description: "Maintain SigmaOS-inxi (system): SigmaOS SigmaOS-inxi component"
 ---
 
 # SigmaOS-inxi Maintenance & Parity Skill
