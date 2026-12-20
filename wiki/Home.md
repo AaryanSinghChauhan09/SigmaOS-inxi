@@ -1,6 +1,6 @@
 # SigmaOS-inxi
 
-SigmaOS SigmaOS-inxi component
+sigmaos-inxi — system information reporter (inxi-style).
 
 ## Overview
 
