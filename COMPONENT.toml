@@ -3,7 +3,7 @@ name = "SigmaOS-inxi"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS SigmaOS-inxi component"
+description = "sigmaos-inxi — system information reporter (inxi-style)"
 upstream = []
 
 [contract]
