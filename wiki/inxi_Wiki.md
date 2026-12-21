@@ -1,6 +1,6 @@
 # SigmaOS-inxi Component Wiki
 
-SigmaOS SigmaOS-inxi component
+sigmaos-inxi — system information reporter (inxi-style)
 
 ## Component contract
 
