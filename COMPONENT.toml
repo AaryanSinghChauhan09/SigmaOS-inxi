@@ -7,7 +7,7 @@ description = "sigmaos-inxi — system information reporter (inxi-style)"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["inxi", "sigmaos-inxi"]
 depends_on = []
 
 [maturity]
