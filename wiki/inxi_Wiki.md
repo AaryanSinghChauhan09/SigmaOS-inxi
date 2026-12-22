@@ -4,7 +4,7 @@ sigmaos-inxi — system information reporter (inxi-style)
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `inxi`, `sigmaos-inxi`
 - **Maturity:** Implemented
 - **Language:** rust
 
