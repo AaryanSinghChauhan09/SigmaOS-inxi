@@ -1,6 +1,6 @@
 # SigmaOS-inxi
 
-- **Description:** sigmaos-inxi — system information reporter (inxi-style)
+- **Description:** System information reporter (inxi-style)
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~1117 non-empty LOC
 - **Tests:** `tests/` present

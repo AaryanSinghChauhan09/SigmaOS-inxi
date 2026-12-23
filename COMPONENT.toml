@@ -3,7 +3,7 @@ name = "SigmaOS-inxi"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "sigmaos-inxi — system information reporter (inxi-style)"
+description = "System information reporter (inxi-style)"
 license = "GPL-3.0-or-later"
 upstream = []
 

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** sigmaos-inxi — system information reporter (inxi-style)
+- **Description:** System information reporter (inxi-style)
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-inxi` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
