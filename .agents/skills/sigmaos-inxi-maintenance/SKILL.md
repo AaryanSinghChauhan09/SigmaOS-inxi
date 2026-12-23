@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-inxi` code, tests, manifests, or docu
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "inxi", "sigmaos-inxi" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
